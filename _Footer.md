@@ -1,1 +1,39 @@
-hi
+`<dependency>
+    <groupId>com.bofa.ecom.agent.util</groupId>
+    <artifactId>ecom-agent-util</artifactId>
+    <version>1.0.0</version>
+    <scope>provided</scope>
+    <exclusions>
+        <exclusion>
+            <groupId>org.apache.ws.commons.axiom</groupId>
+            <artifactId>axiom-impl</artifactId>
+        </exclusion>
+    </exclusions>
+</dependency>
+
+<dependency>
+    <groupId>org.springframework</groupId>
+    <artifactId>spring-core</artifactId>
+    <version>6.1.3</version>
+    <scope>compile</scope>
+    <exclusions>
+        <exclusion>
+            <groupId>org.apache.ws.commons.axiom</groupId>
+            <artifactId>axiom-api</artifactId>
+        </exclusion>
+    </exclusions>
+</dependency>
+
+<dependency>
+    <groupId>org.codehaus.woodstox</groupId>
+    <artifactId>wstx-asl</artifactId>
+    <version>3.2.9</version>
+    <scope>provided</scope>
+    <exclusions>
+        <exclusion>
+            <groupId>commons-logging</groupId>
+            <artifactId>commons-logging</artifactId>
+        </exclusion>
+    </exclusions>
+</dependency>
+`
